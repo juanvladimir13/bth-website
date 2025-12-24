@@ -37,8 +37,10 @@
     }
   },
   "dependencies": {
+    "astro": "5.16.0"
+  },
+  "devDependencies": {
     "@astrojs/tailwind": "^6.0.2",
-    "@astrojs/upgrade": "^0.6.0",
-    "astro": "5.15.4"
+    "@astrojs/upgrade": "^0.6.2"
   }
 }
